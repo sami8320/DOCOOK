@@ -1,0 +1,83 @@
+using System.Collections.Generic;
+using UnityEngine;
+using System;
+
+public class CustomerManager : MonoBehaviour
+{
+    public event Action OnMoveSelectedCustomer;
+
+    [SerializeField] private ClockManager clockManager;
+
+    [SerializeField] private List<CustomerData> customerDatas = new();
+    [SerializeField] private List<DishData> dishDatas = new();
+
+    [SerializeField] private GameObject customerPrefab;
+    [SerializeField] private Transform customerParent;
+
+    [SerializeField] private List<CustomerInstance> customerInstances = new();
+    
+    private int curCursorIndex = -1;
+
+    private void Update()
+    {
+        if (customerInstances.Count == 0) return;
+
+        if (Input.GetKeyDown(KeyCode.LeftArrow)) MoveCursor(-1);
+        else if (Input.GetKeyDown(KeyCode.RightArrow)) MoveCursor(1);
+
+        if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) SelectCustomer();
+    }
+
+    // 손님 방향표로 선택 (커서 이동)
+    private void MoveCursor(int direction)
+    {
+        int nextIndex = Mathf.Clamp(curCursorIndex + direction, 0, customerInstances.Count-1);
+        Debug.Log("nextIndex");
+        if (curCursorIndex == nextIndex) return;
+
+        curCursorIndex = nextIndex;
+        RefreshCursor();
+    }
+
+    // Enter 하면 손님 선택
+    private void SelectCustomer()
+    {
+        customerInstances[curCursorIndex].PlayOrderTexts();
+    }
+
+    private void Refresh()
+    {
+        curCursorIndex = -1;
+        RefreshCursor();
+    }
+
+    private void RefreshCursor()
+    {
+        for (int i = 0; i < customerInstances.Count; i++)
+        {
+            if (curCursorIndex == i) customerInstances[i].Refresh(true);
+            else customerInstances[i].Refresh(false);
+        }
+    }
+
+    private void OnEnable()
+    {
+        clockManager.OnHourPassed += EnterCustomer;
+    }
+
+    private void EnterCustomer()
+    {
+        if (customerInstances.Count >= 3) return;
+
+        GameObject instance = Instantiate(customerPrefab, customerParent);
+        CustomerInstance Instance = instance.GetComponent<CustomerInstance>();
+
+        customerInstances.Add(Instance);
+
+        CustomerData cData = customerDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
+        DishData dData = dishDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
+        Instance.EnterCustomer(cData, dData);
+        Instance.OnCustomerTimeEnded += Refresh;
+    }
+
+}

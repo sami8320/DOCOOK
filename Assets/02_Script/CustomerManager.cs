@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using System;
+using UnityEditor.Rendering;
 
 public class CustomerManager : MonoBehaviour
 {
@@ -14,7 +15,7 @@ public class CustomerManager : MonoBehaviour
     [SerializeField] private GameObject customerPrefab;
     [SerializeField] private Transform customerParent;
 
-    [SerializeField] private List<CustomerInstance> customerInstances = new();
+    private List<CustomerInstance> customerInstances = new();
     
     private int curCursorIndex = -1;
 
@@ -45,9 +46,17 @@ public class CustomerManager : MonoBehaviour
         customerInstances[curCursorIndex].PlayOrderTexts();
     }
 
-    private void Refresh()
+    private void RemoveCustomer(CustomerInstance customer)
     {
-        curCursorIndex = -1;
+        int removeIndex = customerInstances.IndexOf(customer);
+        if (removeIndex < 0) return;
+
+        customerInstances.RemoveAt(removeIndex);
+
+        if (customerInstances.Count == 0) curCursorIndex = -1;
+        else if (removeIndex < curCursorIndex) curCursorIndex--;
+        else if (curCursorIndex >= customerInstances.Count) curCursorIndex = customerInstances.Count -1;
+
         RefreshCursor();
     }
 
@@ -77,7 +86,7 @@ public class CustomerManager : MonoBehaviour
         CustomerData cData = customerDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
         DishData dData = dishDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
         Instance.EnterCustomer(cData, dData);
-        Instance.OnCustomerTimeEnded += Refresh;
+        Instance.OnCustomerTimeEnded += () => RemoveCustomer(Instance);
     }
 
 }

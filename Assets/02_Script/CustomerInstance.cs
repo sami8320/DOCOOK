@@ -57,6 +57,7 @@ public class CustomerInstance : MonoBehaviour
         StartCoroutine(PlayOrderTextsCoroutine());
     }
 
+
     private IEnumerator PlayOrderTextsCoroutine()
     {
         textBar.SetActive(true);
@@ -64,6 +65,7 @@ public class CustomerInstance : MonoBehaviour
         for (int i = 0; i < orderDish.orderTexts.Count; i++)
         {
             orderText.text = orderDish.orderTexts[i];
+            yield return null;
             yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter));
         }
 

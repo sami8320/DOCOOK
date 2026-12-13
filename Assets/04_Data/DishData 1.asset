@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f465a27fa387b15418c01e45f6520be9, type: 3}
   m_Name: DishData 1
   m_EditorClassIdentifier: Assembly-CSharp::DishData
-  dishName: 
+  dishName: pizza
   price: 0
   RecipeData: []
   CookingTool: 
-  orderTexts: []
+  orderTexts:
+  - um
+  - pizza please

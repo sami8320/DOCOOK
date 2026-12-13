@@ -10,7 +10,8 @@ public class CustomerManager : MonoBehaviour
     [SerializeField] private ClockManager clockManager;
 
     [SerializeField] private List<CustomerData> customerDatas = new();
-    [SerializeField] private List<DishData> dishDatas = new();
+    public List<DishData> dishDatas = new();
+    public DishData wrongCooking;
 
     [SerializeField] private GameObject customerPrefab;
     [SerializeField] private Transform customerParent;
@@ -18,15 +19,21 @@ public class CustomerManager : MonoBehaviour
     private List<CustomerInstance> customerInstances = new();
     
     private int curCursorIndex = -1;
+    private bool canSelectCustomers = true;
 
     private void Update()
     {
-        if (customerInstances.Count == 0) return;
+        if (!canSelectCustomers ||customerInstances.Count == 0) return;
 
         if (Input.GetKeyDown(KeyCode.LeftArrow)) MoveCursor(-1);
         else if (Input.GetKeyDown(KeyCode.RightArrow)) MoveCursor(1);
 
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) SelectCustomer();
+    }
+
+    public void SetStoreInputEnabled(bool enabled)
+    {
+        canSelectCustomers = enabled;
     }
 
     // 손님 방향표로 선택 (커서 이동)
@@ -43,6 +50,11 @@ public class CustomerManager : MonoBehaviour
     // Enter 하면 손님 선택
     private void SelectCustomer()
     {
+        if (customerInstances[curCursorIndex].isEndedOrderTexts)
+        {   
+            customerInstances[curCursorIndex].TakeOrder();
+            return;
+        }
         customerInstances[curCursorIndex].PlayOrderTexts();
     }
 
@@ -86,7 +98,7 @@ public class CustomerManager : MonoBehaviour
         CustomerData cData = customerDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
         DishData dData = dishDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
         Instance.EnterCustomer(cData, dData);
-        Instance.OnCustomerTimeEnded += () => RemoveCustomer(Instance);
+        Instance.OnCustomerRemoved += () => RemoveCustomer(Instance);
     }
 
 }

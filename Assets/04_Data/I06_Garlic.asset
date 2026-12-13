@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I06_Garlic
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Garlic
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -5981396453107441345, guid: 11ec5aea190eef9469cc04af33a28bd4, type: 3}

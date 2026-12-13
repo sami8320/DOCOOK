@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I12_Mozzarella
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Mozzarella
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 4906729775570240041, guid: efb97a2200567ab4491f52e77ff0e915, type: 3}

@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f2912e8ccd5c332459a89b5ddc6a3aaf, type: 3}
-  m_Name: CustomerData
+  m_Name: C1
   m_EditorClassIdentifier: Assembly-CSharp::CustomerData
-  customerImage: {fileID: 0}
+  customerImage: {fileID: 8224124334607301300, guid: 1b50eeaeeab7a1b43a03071b31f3f8e8, type: 3}

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I03_Dough
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Dough
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -2807951592436516030, guid: d09012c1e398cef4ea40c73cbbb5269c, type: 3}

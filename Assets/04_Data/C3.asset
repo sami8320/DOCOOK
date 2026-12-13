@@ -9,8 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a36f66bfff014634aa3583f07e8ac86d, type: 3}
-  m_Name: I19_Burdock
-  m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: Burdock
-  ingredientImage: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: f2912e8ccd5c332459a89b5ddc6a3aaf, type: 3}
+  m_Name: C3
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerData
+  customerImage: {fileID: 8466672319293531365, guid: 156d7ff3b4e85af49bdb25039a7574b2, type: 3}

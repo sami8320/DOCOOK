@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 using System;
-using UnityEditor.Rendering;
 
 public class CustomerManager : MonoBehaviour
 {
@@ -96,9 +95,24 @@ public class CustomerManager : MonoBehaviour
         customerInstances.Add(Instance);
 
         CustomerData cData = customerDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
-        DishData dData = dishDatas[UnityEngine.Random.Range(0, customerDatas.Count)];
+        DishData dData = dishDatas[UnityEngine.Random.Range(0, dishDatas.Count)];
         Instance.EnterCustomer(cData, dData);
         Instance.OnCustomerRemoved += () => RemoveCustomer(Instance);
+    }
+
+    private DishData randomSelectDish()
+    {
+        int roll = UnityEngine.Random.Range(0,100);
+
+        int selectedLevel;
+
+        if (roll < 40)      selectedLevel = 1;
+        else if (roll < 80) selectedLevel = 2;
+        else                selectedLevel = 3;
+
+        List<DishData> dishAtLevel = dishDatas.FindAll(dish => dish.level == selectedLevel);
+
+        return dishAtLevel[UnityEngine.Random.Range(0, dishAtLevel.Count)];
     }
 
 }

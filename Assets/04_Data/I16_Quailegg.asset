@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I16_Quailegg
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Quail egg
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 4953154956571981513, guid: 4928881459e230b4ea70cccfe687b609, type: 3}

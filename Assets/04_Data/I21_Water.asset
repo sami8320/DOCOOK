@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a36f66bfff014634aa3583f07e8ac86d, type: 3}
-  m_Name: I18_Tuna
+  m_Name: I21_Water
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: Tuna
-  ingredientImage: {fileID: 0}
+  ingredientName: Water
+  ingredientImage: {fileID: -9181761661106289862, guid: ac21b195f8d5ca04b972c86951f22d12, type: 3}

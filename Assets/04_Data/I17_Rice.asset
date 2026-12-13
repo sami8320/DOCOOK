@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I17_Rice
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Rice
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 6609622898058560583, guid: 99b3959aaafcc8349a2adb15fc765101, type: 3}

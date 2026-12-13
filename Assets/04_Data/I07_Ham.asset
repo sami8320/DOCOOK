@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a36f66bfff014634aa3583f07e8ac86d, type: 3}
   m_Name: I07_Ham
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: ' Ham'
-  ingredientImage: {fileID: 0}
+  ingredientName: Ham
+  ingredientImage: {fileID: -6412387985874508652, guid: 1ce87405fe9e07342959c06c5bac2247, type: 3}

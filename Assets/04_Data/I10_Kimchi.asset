@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I10_Kimchi
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Kimchi
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -6195125093482887912, guid: a6d36557e72f653408e488574495ae04, type: 3}

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I15_Pork
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Pork
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -7108673229093240942, guid: f650107250f04704b8b2c6154f27d638, type: 3}

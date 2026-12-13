@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I08_Indiancurry
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Indian curry
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -7777873690000924757, guid: 4101daca5af4efc408ad14fea42a4c4a, type: 3}

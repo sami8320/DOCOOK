@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I18_Sauce
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Sauce
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -5241548430154410924, guid: caa4445653cd5884693c7e8b0a543b86, type: 3}

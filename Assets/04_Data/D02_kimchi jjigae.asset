@@ -10,12 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f465a27fa387b15418c01e45f6520be9, type: 3}
-  m_Name: DishData 1
+  m_Name: D02_kimchi jjigae
   m_EditorClassIdentifier: Assembly-CSharp::DishData
-  dishName: pizza
-  price: 0
-  RecipeData: []
-  CookingTool: 
+  dishName: Kimchi jjigae
+  price: 50
+  level: 0
+  RecipeData:
+  - {fileID: 11400000, guid: 70f2b56f4aaeb6c4d8ae7cde22ac00d0, type: 2}
+  - {fileID: 11400000, guid: 5ab61920f2f62b6428f2ea2908dbb100, type: 2}
+  - {fileID: 11400000, guid: a98ba320e79156d4eb791393b3ad1f95, type: 2}
+  CookingTool: z
   orderTexts:
-  - um
-  - pizza please
+  - The weather is cold today
+  - 'i want Kimchi jjigae '

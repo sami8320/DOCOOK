@@ -12,12 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f465a27fa387b15418c01e45f6520be9, type: 3}
   m_Name: D01_Kimchifriedrice
   m_EditorClassIdentifier: Assembly-CSharp::DishData
-  dishName: Kimchi fried rice
-  price: 0
+  dishName: Kimbap
+  price: 100
+  level: 1
   RecipeData:
-  - {fileID: 11400000, guid: 5ab61920f2f62b6428f2ea2908dbb100, type: 2}
+  - {fileID: 11400000, guid: 41389c6ba111d9a45baff4fd39275abc, type: 2}
   - {fileID: 11400000, guid: 21cf993dd5bcf4c45b201dbdbe60ac82, type: 2}
-  CookingTool: z
+  - {fileID: 11400000, guid: 8142b22cfb5ddb64abc7c9352f9adeac, type: 2}
+  - {fileID: 11400000, guid: a4494eadb69ff424fb2f14e973966e7f, type: 2}
+  - {fileID: 11400000, guid: 5319ab96c2f0ea446bac04613a848393, type: 2}
+  CookingTool: c
   orderTexts:
   - hello
-  - 'i want Kimchi fried rice '
+  - 'i want Kimbap '

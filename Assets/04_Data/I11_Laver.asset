@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I11_Laver
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Laver
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -4035098636334448393, guid: 3186a6d1f79bf8a49bafde26d5d86929, type: 3}

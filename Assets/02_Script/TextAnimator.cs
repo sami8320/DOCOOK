@@ -1,23 +1,14 @@
 using UnityEngine;
 using TMPro;
 using System.Collections;
+using UnityEngine.UI;
 
-[RequireComponent(typeof(TMP_Text))]
 public class TextAnimator : MonoBehaviour
 {
-    [SerializeField] private TMP_Text textTarget;
+    public static TextAnimator Instance;
 
-    [SerializeField] private float characterDelay = 0.04f;
-
-    private Coroutine typingCoroutine;
-
-    private void Awke()
+    private void Awake()
     {
-        textTarget = GetComponent<TMP_Text>();
-    }
-
-    public void Play(string message)
-    {
-        textTarget = GetComponent<TMP_Text>();
+        Instance = this;
     }
 }

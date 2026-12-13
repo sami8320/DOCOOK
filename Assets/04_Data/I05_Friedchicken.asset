@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a36f66bfff014634aa3583f07e8ac86d, type: 3}
   m_Name: I05_Friedchicken
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: ' Fried chicken'
-  ingredientImage: {fileID: 0}
+  ingredientName: Fried chicken
+  ingredientImage: {fileID: -4711553841280273582, guid: ad6fc4928030023488e46fdeeca18ed6, type: 3}

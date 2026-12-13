@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I14_Onion
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Onion
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -3074489142186999478, guid: 3e9d10fbb9dc7d841964bf958d4ab38d, type: 3}

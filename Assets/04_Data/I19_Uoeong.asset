@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a36f66bfff014634aa3583f07e8ac86d, type: 3}
-  m_Name: I20_Water
+  m_Name: I19_Uoeong
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: Water
-  ingredientImage: {fileID: 0}
+  ingredientName: Uoeong
+  ingredientImage: {fileID: 5100113733326986391, guid: d2518b4825fe44e4e82c1a7c8245b226, type: 3}

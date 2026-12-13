@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I01_Anchovy
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Anchovy
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: -7995126695386096967, guid: 1624cc3ab6cec6b44924b73d2e7f4623, type: 3}

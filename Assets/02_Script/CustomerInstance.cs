@@ -3,8 +3,6 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using System;
-using UnityEngine.SocialPlatforms.Impl;
-using Unity.VisualScripting;
 
 public class CustomerInstance : MonoBehaviour
 {
@@ -18,6 +16,7 @@ public class CustomerInstance : MonoBehaviour
     [SerializeField] private GameObject textBar;
     [SerializeField] private TMP_Text orderText;
     [SerializeField] private GameObject Visuals;
+    [SerializeField] private Image customerImage;
 
     [Header("타이머 관련")]
     [SerializeField] private float minTimer;
@@ -68,6 +67,7 @@ public class CustomerInstance : MonoBehaviour
     public void EnterCustomer(CustomerData cData, DishData dData)
     {
         customerData = cData;
+        customerImage.sprite = cData.customerImage;
         orderDish = dData;
         SetTimer();
     }
@@ -109,7 +109,7 @@ public class CustomerInstance : MonoBehaviour
         {
             Debug.Log("잘못된 음식을 제출함");
             ScoreManager.Instance.Reputation -= mistakePenalty;
-            ScoreManager.Instance.Money += mistakePenaltyMoney;
+            ScoreManager.Instance.Money -= mistakePenaltyMoney;
             ScoreManager.Instance.RefreshUI();
             IngredientInputManager.Instance.InitDish();
             RemoveSelf();

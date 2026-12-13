@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I02_Beef
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Beef
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 991050738049041272, guid: 34859f796e7399d46bbce7d083759df6, type: 3}

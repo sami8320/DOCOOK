@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I09_Jang
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Jang
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 7353199742852191746, guid: 5dc9fb54c4725864f929991504e297d0, type: 3}

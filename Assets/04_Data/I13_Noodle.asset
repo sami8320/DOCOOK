@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: I13_Noodle
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
   ingredientName: Noodle
-  ingredientImage: {fileID: 0}
+  ingredientImage: {fileID: 56287017309636531, guid: bbe42b9cd884f0043b7d3adf57e6a1cc, type: 3}

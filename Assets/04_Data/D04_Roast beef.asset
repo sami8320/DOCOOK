@@ -17,7 +17,8 @@ MonoBehaviour:
   level: 0
   RecipeData:
   - {fileID: 11400000, guid: 0e62c1e23c977e146b195199b065c8d5, type: 2}
-  CookingTool: x
+  CookingTool: v
+  cookImage: {fileID: -7472254467221915223, guid: 422631d4c9935404fb1f8c7d23f11be1, type: 3}
   orderTexts:
   - Ooga-ooga
   - I want Roast beef

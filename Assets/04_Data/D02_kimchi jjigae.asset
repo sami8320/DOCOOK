@@ -20,6 +20,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5ab61920f2f62b6428f2ea2908dbb100, type: 2}
   - {fileID: 11400000, guid: a98ba320e79156d4eb791393b3ad1f95, type: 2}
   CookingTool: z
+  cookImage: {fileID: -6260388005661051197, guid: 05949a7f3c11f734dba100b35950e307, type: 3}
   orderTexts:
   - The weather is cold today
   - 'i want Kimchi jjigae '

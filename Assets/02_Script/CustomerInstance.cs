@@ -118,15 +118,7 @@ public class CustomerInstance : MonoBehaviour
 
     private bool CheckCompleteDish()
     {
-        if (orderDish.CookingTool != IngredientInputManager.Instance.cookingTool) return false;
-        if (orderDish.RecipeData.Count != IngredientInputManager.Instance.currentIngredients.Count) return false;
-
-        for (int i = 0; i < orderDish.RecipeData.Count; i++)
-        {
-            if (orderDish.RecipeData[i] != IngredientInputManager.Instance.currentIngredients[i]) return false;
-        }
-
-        return true;
+        return IngredientInputManager.Instance.spawnedDish.dishData == orderDish;
     }
 
     private IEnumerator PlayOrderTextsCoroutine()

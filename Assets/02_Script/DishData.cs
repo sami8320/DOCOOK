@@ -10,6 +10,7 @@ public class DishData : ScriptableObject
 
     public List<IngredientData> RecipeData = new(); 
     public string CookingTool;
+    public Sprite cookImage;
 
     [Header("주문 대사")] 
     public List<string> orderTexts = new();

@@ -21,6 +21,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 91301608c0f5bc04b81bf1c6f8348d42, type: 2}
   - {fileID: 11400000, guid: 5319ab96c2f0ea446bac04613a848393, type: 2}
   CookingTool: x
+  cookImage: {fileID: -6424075403181146960, guid: 8f468f421a0a357419649a603bb09b24, type: 3}
   orderTexts:
   - I'm so hungry.
   - 'Fried rice please '

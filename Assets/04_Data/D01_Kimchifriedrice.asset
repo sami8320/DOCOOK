@@ -22,6 +22,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a4494eadb69ff424fb2f14e973966e7f, type: 2}
   - {fileID: 11400000, guid: 5319ab96c2f0ea446bac04613a848393, type: 2}
   CookingTool: c
+  cookImage: {fileID: -7575324891096456325, guid: 013c8de9e632fd64ab2742d11b8262ac, type: 3}
   orderTexts:
   - hello
   - 'i want Kimbap '
